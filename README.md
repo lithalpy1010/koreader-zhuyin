@@ -50,7 +50,7 @@
 > [!IMPORTANT]
 > 本鍵盤透過取代 KOReader 的 `zh_keyboard.lua` 運作，請務必先備份原始檔案。已實測於 **Kindle**，並適用於可存取 `koreader/frontend/` 目錄的裝置（如 Kindle、Kobo、PocketBook、Linux 桌面版等）。
 
-1. **下載檔案**：前往 [Releases](https://github.com/lithalpy1010/koreader-zhuyin/releases) 下載最新壓縮檔，或直接下載本專案的 `keyboardlayouts/` 資料夾。
+1. **下載檔案**：前往 Releases 下載最新壓縮檔（koreader-zhuyin-v*.zip），或於專案首頁點右上角 <> Code → Download ZIP 下載整個專案後，取出其中的 keyboardlayouts/ 資料夾。
 2. **備份原檔**：在裝置上找到 KOReader 的鍵盤佈局目錄，先將原本的 `zh_keyboard.lua` 備份（例如改名為 `zh_keyboard.lua.bak`）：
    - **Kindle**：`koreader/frontend/ui/data/keyboardlayouts/`（裝置內路徑 `/mnt/us/koreader/frontend/ui/data/keyboardlayouts/`）
    - **Kobo**：`.adds/koreader/frontend/ui/data/keyboardlayouts/`
