@@ -5,6 +5,9 @@
 
 [繁體中文說明](README.md)
 
+> [!IMPORTANT]
+> This layout replaces KOReader's stock `zh_keyboard.lua`. Always back up the original file first. Currently tested only on the **2022 Kindle Scribe**; it should also work on other devices where `koreader/frontend/` is user-accessible (other Kindle models, Kobo, PocketBook, Linux desktop, etc.) — feedback from other devices is welcome!
+
 A **Dachen (大千) Zhuyin / Bopomofo** virtual keyboard layout for [KOReader](https://github.com/koreader/koreader) that replaces the stock stroke-based Chinese keyboard (`zh_keyboard.lua`), featuring an interactive candidate bar and **instant one-tap switching between Traditional and Simplified Chinese output** within the same input interface.
 
 <p align="center">
