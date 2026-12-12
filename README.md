@@ -5,6 +5,9 @@
 
 [English Documentation](README.en.md)
 
+> [!IMPORTANT]
+> 本鍵盤透過取代 KOReader 的 `zh_keyboard.lua` 運作，請務必先備份原始檔案。目前僅於 **2022 Kindle Scribe** 實機測試通過；理論上也適用於其他可存取 `koreader/frontend/` 目錄的裝置（如其他 Kindle 機型、Kobo、PocketBook、Linux 桌面版等），歡迎回報各機型測試結果。
+
 這是一套專為 [KOReader](https://github.com/koreader/koreader) 打造的**大千式注音輸入法鍵盤佈局**，可直接取代 KOReader 原生的筆畫輸入鍵盤（`zh_keyboard.lua`），並支援在**同一個輸入介面中隨時一鍵切換「繁體中文」與「簡體中文」輸出**。
 
 <p align="center">
