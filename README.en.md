@@ -36,7 +36,7 @@ A **Dachen (大千) Zhuyin / Bopomofo** virtual keyboard layout for [KOReader](h
 > [!IMPORTANT]
 > This layout replaces KOReader's stock `zh_keyboard.lua`. Always back up the original file first. Tested on **Kindle**, and compatible with devices where `koreader/frontend/` is user-accessible (Kindle, Kobo, PocketBook, Linux desktop, etc.).
 
-1. **Download** the latest koreader-zhuyin-v*.zip from Releases (or click <> Code → Download ZIP on the repository homepage and extract the keyboardlayouts/ folder).
+1. **Download** the latest `koreader-zhuyin-v*.zip` from [Releases](https://github.com/lithalpy1010/koreader-zhuyin/releases) (or click **`<> Code` → `Download ZIP`** on the repository homepage and extract the `keyboardlayouts/` folder).
 2. **Back up** your existing `zh_keyboard.lua` in KOReader's keyboard layout directory:
    - **Kindle**: `koreader/frontend/ui/data/keyboardlayouts/` (`/mnt/us/koreader/frontend/ui/data/keyboardlayouts/`)
    - **Kobo**: `.adds/koreader/frontend/ui/data/keyboardlayouts/`
